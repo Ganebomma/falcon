@@ -41,3 +41,13 @@ editors/vscode/*.vsix
 # Built Falcon DevTools extension (scripts/build_devtools_extension.sh)
 falcon-dart/extension/devtools/build/
 .falcon-mcp-session
+
+# Dependencies: restored by `npm ci` from package-lock.json
+node_modules/
+
+# Generated Falcon output and runtime state at the repo root
+/falcon-report.html
+/.falcon-data/
+
+# Agent tool state (gstack)
+.gstack/
