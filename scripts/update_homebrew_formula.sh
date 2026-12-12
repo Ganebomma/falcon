@@ -111,7 +111,9 @@ class Falcon < Formula
   end
 
   def install
-    package_dir = Dir["falcon-#{version}-macos-*"].first
+    # Homebrew unpacks a tarball with one top-level folder and runs install inside
+    # it, so the folder is usually gone from the path; fall back to the current one.
+    package_dir = Dir["falcon-#{version}-macos-*"].first || "."
     bin.install "#{package_dir}/falcon"
     bin.install "#{package_dir}/falcon-flutter" if File.exist?("#{package_dir}/falcon-flutter")
     bin.install "#{package_dir}/falcon-lsp"
