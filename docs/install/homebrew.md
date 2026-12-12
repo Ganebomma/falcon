@@ -1,39 +1,35 @@
 # Homebrew Install
 
-**Status: not live yet.** The `falcon-lint/homebrew-tap` repository doesn't
-exist yet and `HOMEBREW_TAP_TOKEN` isn't configured, so `brew tap
-falcon-lint/tap` currently fails. Use the [curl install script or `cargo
-install`](../getting-started.md#installation) instead until this is set up.
-
-## How it's meant to work
-
-Falcon's release workflow is wired to publish preview macOS formula updates to
-a Homebrew tap when a GitHub Release tag is published:
+Falcon is in the `viveky259259/tap` Homebrew tap (macOS, Apple silicon and
+Intel), from 0.8.1:
 
 ```bash
-brew tap falcon-lint/tap
-brew install falcon
+brew install viveky259259/tap/falcon
 ```
 
-The formula would install all three release binaries:
+The formula installs the release binaries:
 
 - `falcon`
+- `falcon-flutter` (the same CLI under a name no other tool uses)
 - `falcon-lsp`
 - `falcon-mcp`
 
-Release automation (`.github/workflows/release.yml`, `homebrew` job) downloads
-`SHA256SUMS` from the Falcon GitHub Release and writes `Formula/falcon.rb` in
-the tap with separate macOS ARM64 and x64 archive URLs, via
-`scripts/update_homebrew_formula.sh`.
+The binaries are not notarized yet.
 
-To turn this on, a maintainer needs to:
+## Release automation
 
-1. Create the `falcon-lint/homebrew-tap` GitHub repository.
-2. Configure `HOMEBREW_TAP_TOKEN`: a token with write access to that repo.
-3. Optionally set `HOMEBREW_TAP_REPOSITORY` to override the default
-   `falcon-lint/homebrew-tap` target.
+The release workflow (`.github/workflows/release.yml`, `homebrew` job)
+downloads `SHA256SUMS` from the GitHub Release and writes `Formula/falcon.rb`
+in the tap with separate macOS ARM64 and x64 archive URLs, via
+`scripts/update_homebrew_formula.sh`, then commits and pushes it.
 
-Until then, the `homebrew` release job no-ops (see its `::notice::Skipping
-Homebrew tap update` log line) rather than failing the release.
+It needs:
 
-This is the live preview tap path, not GA notarized distribution.
+1. `HOMEBREW_TAP_TOKEN`: a secret with a token that can push to the tap.
+2. Optionally `HOMEBREW_TAP_REPOSITORY`: a repository variable to use a tap
+   other than the default `viveky259259/homebrew-tap`.
+
+Without the token the job skips the update with a warning
+(`Skipping Homebrew tap update`) instead of failing the release, and the tap
+keeps its old formula until it is updated by hand: run the script with
+`--tap-dir` pointing at a clone of the tap and push the result.

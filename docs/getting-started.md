@@ -131,8 +131,13 @@ from the Dock or Start menu and did not pick up your shell's PATH — set
 
 ### Homebrew
 
-Not published yet — the `falcon-lint/homebrew-tap` repository doesn't exist.
-See [docs/install/homebrew.md](install/homebrew.md) for status.
+On macOS:
+
+```bash
+brew install viveky259259/tap/falcon
+```
+
+See [docs/install/homebrew.md](install/homebrew.md) for what it installs.
 
 ### Verify installation
 
