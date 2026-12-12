@@ -31,7 +31,7 @@ Binaries: `falcon` (CLI), `falcon-lsp` (LSP server), `falcon-mcp` (MCP server).
 - `src/doctor/` — environment diagnosis and repair (`falcon doctor`): checks, fixers, Flutter installer
 - `src/lsp/`, `src/mcp/`, `src/api/` — protocol servers
 - `src/dashboard/`, `src/ci/` — reporting/CI integrations
-- `falcon_dart/`, `falcon-dart/` — Dart-side companion package
+- `falcon-dart/` — Dart-side companion package
 - `tests/` — integration tests
 
 Tree-sitter parses Dart; rayon parallelizes file walks.

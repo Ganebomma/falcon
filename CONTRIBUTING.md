@@ -1,9 +1,8 @@
 # Contributing to Falcon
 
-Falcon is currently executing the May-November 2026 council roadmap in
-`backlog-2026-05-19-six-month.md`. Keep changes aligned with the active monthly
-milestone and avoid widening the product surface while the core review and MCP
-flows are stabilizing.
+See `ROADMAP.md` for where Falcon is heading. Keep changes aligned with it and
+avoid widening the product surface while the core review and MCP flows are
+stabilizing.
 
 ## Build and Test
 
