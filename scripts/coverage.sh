@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 # Coverage helper for Falcon.
 # Wraps cargo-llvm-cov with the invocations used by the coverage-uplift initiative.
-# See docs/superpowers/specs/2026-05-25-coverage-uplift-design.md.
 
 set -euo pipefail
 

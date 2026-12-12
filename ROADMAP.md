@@ -705,7 +705,7 @@ Prometheus export produces valid scrape-ready metrics.
 - [x] Dataset analysis script for AI-generated Flutter files (`content/dataset-analysis.sh`) ✅
 - [x] Blog series: "What [AI Tool] gets wrong in Flutter" — 5-part series with SEO strategy (`content/blog-series-what-ai-gets-wrong.md`) ✅
 - [x] Conference talk: "Why your AI-generated Flutter app will crash in production" — 30-min outline with speaker notes (`content/conference-talk-outline.md`) ✅
-- [x] Partnership outreach to Cursor, Windsurf, Copilot, Google Flutter — templates + tracking (`content/partnership-outreach.md`) ✅
+- [x] Partnership outreach to Cursor, Windsurf, Copilot, Google Flutter ✅
 
 ### v1.x Success Metrics
 

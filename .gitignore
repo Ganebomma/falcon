@@ -51,3 +51,7 @@ node_modules/
 
 # Agent tool state (gstack)
 .gstack/
+
+# Agent working notes (plans, specs, goal logs): keep them local
+/docs/superpowers/
+/docs/goal-history/
