@@ -1,6 +1,6 @@
 # Falcon Backlog — May → Nov 2026
 
-Derived from `council-2026-05-19-six-month-roadmap.md`. One epic per month + a cross-cutting kill/deprecation epic. Each story has acceptance criteria; each task is a concrete imperative work item. T-shirt sizes: **S** (≤1d), **M** (2–4d), **L** (1–2w), **XL** (2–4w).
+Derived from the 2026-05-19 six-month roadmap council. One epic per month + a cross-cutting kill/deprecation epic. Each story has acceptance criteria; each task is a concrete imperative work item. T-shirt sizes: **S** (≤1d), **M** (2–4d), **L** (1–2w), **XL** (2–4w).
 
 **Legend:** `[EPIC-N]` → epic, `[N.M]` → story, `→` → task. Owner roles: `cli`, `lsp`, `mcp`, `rules`, `core` (parser/resolution), `ci`, `pkg` (distribution), `vsix`, `docs`.
 
